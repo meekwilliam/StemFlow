@@ -103,3 +103,7 @@ In Xcode choose **Product > Show Build Folder in Finder**, open `Products/Debug`
 
 [pods-control](https://github.com/raulgg/pods-control) (MIT) showed which Core Audio properties report
 whether each AirPod is in an ear.
+
+## License
+
+[MIT](LICENSE)
