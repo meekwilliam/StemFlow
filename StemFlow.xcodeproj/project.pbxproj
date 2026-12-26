@@ -1,0 +1,346 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		107131B3809989C223C163B0 /* AppMain.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4630DA3505ED9B4FF9DDC34D /* AppMain.swift */; };
+		8EB55287AD55C3ADF8BCFAA4 /* NowPlayingClaimer.swift in Sources */ = {isa = PBXBuildFile; fileRef = D9943B640BE00235D7338156 /* NowPlayingClaimer.swift */; };
+		EEA8A2B65169F7B59BA1FE11 /* FlowControl.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2C42E68548D6BB8F7CC4FFE4 /* FlowControl.swift */; };
+		A1C4E7702B9D4F6E8A3B5C61 /* AudioProcesses.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1C4E7702B9D4F6E8A3B5C62 /* AudioProcesses.swift */; };
+		A1C4E7702B9D4F6E8A3B5CA1 /* PressHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1C4E7702B9D4F6E8A3B5CA2 /* PressHelper.swift */; };
+		A1C4E7702B9D4F6E8A3B5C91 /* AudioOutput.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1C4E7702B9D4F6E8A3B5C92 /* AudioOutput.swift */; };
+		A1C4E7702B9D4F6E8A3B5C81 /* EarMonitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1C4E7702B9D4F6E8A3B5C82 /* EarMonitor.swift */; };
+		A1C4E7702B9D4F6E8A3B5C71 /* PhraseListener.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1C4E7702B9D4F6E8A3B5C72 /* PhraseListener.swift */; };
+		F27E6D4D4D3BAEDD1896B7E1 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB9604E3B1B94ABAE67D0CC3 /* AppDelegate.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		1CC69B54664F61A031D9B8CE /* StemFlow.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = StemFlow.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		2C42E68548D6BB8F7CC4FFE4 /* FlowControl.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = FlowControl.swift; sourceTree = "<group>"; };
+		A1C4E7702B9D4F6E8A3B5C62 /* AudioProcesses.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = AudioProcesses.swift; sourceTree = "<group>"; };
+		A1C4E7702B9D4F6E8A3B5CA2 /* PressHelper.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PressHelper.swift; sourceTree = "<group>"; };
+		A1C4E7702B9D4F6E8A3B5C92 /* AudioOutput.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = AudioOutput.swift; sourceTree = "<group>"; };
+		A1C4E7702B9D4F6E8A3B5C82 /* EarMonitor.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = EarMonitor.swift; sourceTree = "<group>"; };
+		A1C4E7702B9D4F6E8A3B5C72 /* PhraseListener.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PhraseListener.swift; sourceTree = "<group>"; };
+		4630DA3505ED9B4FF9DDC34D /* AppMain.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = AppMain.swift; sourceTree = "<group>"; };
+		BB9604E3B1B94ABAE67D0CC3 /* AppDelegate.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		D9943B640BE00235D7338156 /* NowPlayingClaimer.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = NowPlayingClaimer.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		0C6D980092D4961AE9271E16 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		459CB1A22508BE1D7B0B2485 = {
+			isa = PBXGroup;
+			children = (
+				D7ABC7070A81D562E9BC1D2F /* Products */,
+				E8CAFD409E707B48222D7359 /* StemFlow */,
+			);
+			sourceTree = "<group>";
+		};
+		D7ABC7070A81D562E9BC1D2F /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				1CC69B54664F61A031D9B8CE /* StemFlow.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		E8CAFD409E707B48222D7359 /* StemFlow */ = {
+			isa = PBXGroup;
+			children = (
+				BB9604E3B1B94ABAE67D0CC3 /* AppDelegate.swift */,
+				4630DA3505ED9B4FF9DDC34D /* AppMain.swift */,
+				2C42E68548D6BB8F7CC4FFE4 /* FlowControl.swift */,
+				A1C4E7702B9D4F6E8A3B5C62 /* AudioProcesses.swift */,
+				A1C4E7702B9D4F6E8A3B5CA2 /* PressHelper.swift */,
+				A1C4E7702B9D4F6E8A3B5C92 /* AudioOutput.swift */,
+				A1C4E7702B9D4F6E8A3B5C82 /* EarMonitor.swift */,
+				A1C4E7702B9D4F6E8A3B5C72 /* PhraseListener.swift */,
+				D9943B640BE00235D7338156 /* NowPlayingClaimer.swift */,
+			);
+			path = StemFlow;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		2EC1238F07CFC99D0D72B48C /* StemFlow */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A4316F6A16744CF04FF86837 /* Build configuration list for PBXNativeTarget "StemFlow" */;
+			buildPhases = (
+				3A95F946111ADEA0837B0EBD /* Sources */,
+				0C6D980092D4961AE9271E16 /* Frameworks */,
+				897995A7B955B8192E94CDD0 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = StemFlow;
+			productName = StemFlow;
+			productReference = 1CC69B54664F61A031D9B8CE /* StemFlow.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		594429B7EFA8331755EF9DC4 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					2EC1238F07CFC99D0D72B48C = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = EAB387A9DBD53125AD8E8D77 /* Build configuration list for PBXProject "StemFlow" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 459CB1A22508BE1D7B0B2485;
+			productRefGroup = D7ABC7070A81D562E9BC1D2F /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				2EC1238F07CFC99D0D72B48C /* StemFlow */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		897995A7B955B8192E94CDD0 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		3A95F946111ADEA0837B0EBD /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F27E6D4D4D3BAEDD1896B7E1 /* AppDelegate.swift in Sources */,
+				107131B3809989C223C163B0 /* AppMain.swift in Sources */,
+				EEA8A2B65169F7B59BA1FE11 /* FlowControl.swift in Sources */,
+				A1C4E7702B9D4F6E8A3B5C61 /* AudioProcesses.swift in Sources */,
+				A1C4E7702B9D4F6E8A3B5CA1 /* PressHelper.swift in Sources */,
+				A1C4E7702B9D4F6E8A3B5C91 /* AudioOutput.swift in Sources */,
+				A1C4E7702B9D4F6E8A3B5C81 /* EarMonitor.swift in Sources */,
+				A1C4E7702B9D4F6E8A3B5C71 /* PhraseListener.swift in Sources */,
+				8EB55287AD55C3ADF8BCFAA4 /* NowPlayingClaimer.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		1E8CF8662E5AB08688B99914 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "-";
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_APP_SANDBOX = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_LSUIElement = YES;
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "StemFlow listens for the words “press enter” while Flow is dictating.";
+				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "StemFlow recognizes the words “press enter” on this Mac to end dictation.";
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = local.stemflow.StemFlow;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		2D551372C9D055FD939B0F70 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		4377834BBEB3EF652C441066 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Owholemodule";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		A1205722DEA0C0678BD2C476 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "-";
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_APP_SANDBOX = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_LSUIElement = YES;
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "StemFlow listens for the words “press enter” while Flow is dictating.";
+				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "StemFlow recognizes the words “press enter” on this Mac to end dictation.";
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = local.stemflow.StemFlow;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A4316F6A16744CF04FF86837 /* Build configuration list for PBXNativeTarget "StemFlow" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1E8CF8662E5AB08688B99914 /* Release */,
+				A1205722DEA0C0678BD2C476 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		EAB387A9DBD53125AD8E8D77 /* Build configuration list for PBXProject "StemFlow" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2D551372C9D055FD939B0F70 /* Debug */,
+				4377834BBEB3EF652C441066 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 594429B7EFA8331755EF9DC4 /* Project object */;
+}
